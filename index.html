@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECR Demo App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>ECR Demo App</h1>
+    <p>Containerized and stored in AWS Elastic Container Registry</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>App Info</h2>
+      <p><strong>Version:</strong> <span id="version">1.0.0</span></p>
+      <p><strong>Server time:</strong> <span id="time"></span></p>
+    </section>
+
+    <section class="card">
+      <h2>Counter</h2>
+      <p id="count">0</p>
+      <button id="btn">Click me</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by the Dev team, shipped by DevOps</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
